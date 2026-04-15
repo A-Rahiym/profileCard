@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <article class="profile-card" data-testid="test-profile-card" aria-labelledby="user-name">
+      <figure class="profile-card__avatar-wrap">
+        <img
+          class="profile-card__avatar"
+          data-testid="test-user-avatar"
+          src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=320&q=80"
+          alt="Portrait of Christian Jeria wearing a cap and blue shirt"
+        >
+      </figure>
+
+      <div class="profile-card__content">
+        <header class="profile-card__header">
+          <h2 id="user-name" data-testid="test-user-name">Christian Jeria</h2>
+          <p class="profile-card__role">Designer</p>
+          <p class="profile-card__time-label">
+            Current epoch time:
+            <span data-testid="test-user-time">0</span>
+          </p>
+        </header>
+
+        <p class="profile-card__bio" data-testid="test-user-bio">
+          Christian creates calm, functional interfaces and enjoys clean typography, sketching ideas, and working on front-end details that make products easier to use.
+        </p>
+
+        <nav class="profile-card__social" data-testid="test-user-social-links" aria-label="Social links">
+          <ul class="social-links">
+            <li>
+              <a
+                data-testid="test-user-social-twitter"
+                href="https://twitter.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Twitter
+              </a>
+            </li>
+            <li>
+              <a
+                data-testid="test-user-social-github"
+                href="https://github.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a
+                data-testid="test-user-social-linkedin"
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <section class="profile-card__section" data-testid="test-user-hobbies" aria-labelledby="hobbies-title">
+          <h3 id="hobbies-title">Hobbies</h3>
+          <ul>
+            <li>Drawing layouts</li>
+            <li>Photography walks</li>
+            <li>Reading about design systems</li>
+          </ul>
+        </section>
+
+        <section class="profile-card__section" data-testid="test-user-dislikes" aria-labelledby="dislikes-title">
+          <h3 id="dislikes-title">Dislikes</h3>
+          <ul>
+            <li>Cluttered interfaces</li>
+            <li>Broken spacing</li>
+            <li>Unreadable contrast</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
